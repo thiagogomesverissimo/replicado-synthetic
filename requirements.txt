@@ -1,0 +1,7 @@
+requests
+pandas
+sqlalchemy
+beautifulsoup4
+sdv
+python-dotenv
+pyodbc
